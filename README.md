@@ -15,4 +15,4 @@
 
 ## Разработчику
 
-[Задача на прототип](docs/task.md) · [Как принимаем работу](docs/acceptance.md)
+[Задача на прототип](docs/task.md) · [Технический дизайн](docs/design.md) · [Как принимаем работу](docs/acceptance.md)
